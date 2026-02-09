@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Boutique en ligne</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+}
+
+/* ===== BIENVENUE ===== */
+.welcome{
+    background:#fff;
+    text-align:center;
+    padding:40px 20px;
+    border-bottom:2px solid #ddd;
+}
+.welcome h1{margin:0;color:#222}
+.welcome p{color:#555}
+
+/* ===== PRODUITS ===== */
+.products{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:20px;
+}
+.product{
+    background:#fff;
+    width:220px;
+    margin:10px;
+    padding:10px;
+    text-align:center;
+    border-radius:6px;
+}
+.product img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+button{
+    background:#000;
+    color:#fff;
+    border:none;
+    padding:8px 15px;
+    cursor:pointer;
+    margin-top:5px;
+}
+
+/* ===== FORMULAIRE ===== */
+#formContainer{
+    display:none;
+    position:fixed;
+    top:0;left:0;
+    width:100%;height:100%;
+    background:rgba(0,0,0,.5);
+    justify-content:center;
+    align-items:center;
+}
+#form{
+    background:#fff;
+    padding:20px;
+    width:300px;
+}
+#form input{
+    width:100%;
+    margin:5px 0;
+    padding:8px;
+}
+
+/* ===== REÇU ===== */
+.receipt{padding:20px}
+.entry{
+    background:#fff;
+    margin:10px 0;
+    padding:10px;
+}
+.entry button{
+    background:red;
+}
+.clear{
+    background:darkred;
+    margin:10px 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== BIENVENUE ===== -->
+<div class="welcome">
+<h1>Bienvenue dans notre boutique en ligne</h1>
+<p>Découvrez nos vêtements, chaussures et accessoires tendance à prix abordables.</p>
+</div>
+
+<!-- ===== PRODUITS ===== -->
+<div class="products">
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIYKho1AephJv97onSjONV0KqcOzyz0C-xIQ&s">
+<h3>Jean taille haute bleu clair</h3>
+<p>30 000 Ar</p>
+<button onclick="buy('Jean taille haute bleu clair',30000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://www.cache-cache.fr/on/demandware.static/-/Sites-Cache_cache_master/default/dwdd6542d8/pull-avec-col-en-v-beige-femme-vue6-36125315850730311.jpg">
+<h3>Pull oversize beige</h3>
+<p>25 000 Ar</p>
+<button onclick="buy('Pull oversize beige',25000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://podoways.fr/cdn/shop/files/Basketblancheshommeconfortable.webp?v=1742203227&width=2200">
+<h3>Baskets blanches classiques</h3>
+<p>70 000 Ar</p>
+<button onclick="buy('Baskets blanches classiques',70000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTHkBL2HXTA4bGJrONdeIJEO0rpN29UCr82Q&s">
+<h3>Mocassins marron en cuir</h3>
+<p>65 000 Ar</p>
+<button onclick="buy('Mocassins marron en cuir',65000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrrMAAzJ_jCCYZ7qHnsmxIoOHxZ-uamWANwA&s">
+<h3>Bottines noires</h3>
+<p>60 000 Ar</p>
+<button onclick="buy('Bottines noires',60000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQsKgOr5DSxOCBhCfxlWsHg4GNMa-esAf49Q&s">
+<h3>Escarpins rouges</h3>
+<p>30 000 Ar</p>
+<button onclick="buy('Escarpins rouges',30000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT4Yr0I_YQtwgXGbNCgn-j1vRJ__m9UqcJNbQ&s">
+<h3>Ballerines noires</h3>
+<p>20 000 Ar</p>
+<button onclick="buy('Ballerines noires',20000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNicxlhHLTyw_5ysS9YE7Wdv6aB_pL8kJ2cg&s">
+<h3>Sandales beiges</h3>
+<p>25 000 Ar</p>
+<button onclick="buy('Sandales beiges',25000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVY1rtBZOyargQFPtOZ22iClEq2EmFpeF4YA&s">
+<h3>Sac à dos noir</h3>
+<p>50 000 Ar</p>
+<button onclick="buy('Sac à dos noir',50000)">Acheter</button>
+</div>
+
+<div class="product">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv49VTzWMl7FXqR0jrHSZk74k70rOUxkHZOg&s">
+<h3>Sac à bandoulière marron</h3>
+<p>30 000 Ar</p>
+<button onclick="buy('Sac à bandoulière marron',30000)">Acheter</button>
+</div>
+
+</div>
+
+<!-- ===== FORMULAIRE ===== -->
+<div id="formContainer">
+<div id="form">
+<h3>Commande</h3>
+<p id="prod"></p>
+<input id="name" placeholder="Nom">
+<input id="contact" placeholder="Téléphone">
+<input id="address" placeholder="Adresse">
+<button onclick="send()">Valider</button>
+<button onclick="closeForm()">Annuler</button>
+</div>
+</div>
+
+<button class="clear" onclick="clearAll()">🗑 Supprimer toutes les commandes</button>
+
+<div class="receipt" id="receipt"></div>
+
+<script>
+let p='', pr=0;
+
+function buy(n,price){
+    p=n; pr=price;
+    prod.innerText=n+' - '+price+' Ar';
+    formContainer.style.display='flex';
+}
+
+function closeForm(){
+    formContainer.style.display='none';
+}
+
+function send(){
+    if(!confirm("Confirmer la commande ?")) return;
+    receipt.innerHTML+=`
+    <div class="entry">
+    <strong>Reçu</strong><br>
+    Produit: ${p}<br>
+    Prix: ${pr} Ar<br>
+    Client: ${name.value}<br>
+    Contact: ${contact.value}<br>
+    Adresse: ${address.value}<br>
+    <button onclick="this.parentElement.remove()">Supprimer</button>
+    </div>`;
+    closeForm();
+    name.value=contact.value=address.value='';
+}
+
+function clearAll(){
+    if(confirm("Supprimer toutes les commandes ?")){
+        receipt.innerHTML='';
+    }
+}
+</script>
+
+</body>
+</html>
